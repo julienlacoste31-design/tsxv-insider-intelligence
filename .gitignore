@@ -1,0 +1,18 @@
+# SQLite databases (too large for GitHub)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Raw data folders (too large)
+ALLCSVPRICED/
+HistoricPricingTSXV5Y/
+
+# OS
+.DS_Store
+Thumbs.db
